@@ -3,25 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080b14">
-<title>Claudio Farias | Portfolio 2026</title>
+<meta name="theme-color" content="#0b1411">
+<title>Benja Rodríguez | Portfolio 2026</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --bg: #080b14;
-  --panel: #101522;
-  --panel2: #151c2b;
-  --border: #242d40;
-  --text: #f3f6ff;
-  --muted: #8994aa;
-  --accent: #7c5cff;
-  --cyan: #00d4ff;
-  --green: #39d98a;
-  --radius: 17px;
+  --bg: #0b1411;
+  --panel: #111d18;
+  --panel2: #17261f;
+  --border: #2a3d33;
+  --text: #f4f8f2;
+  --muted: #93a89c;
+  --accent: #ff7a45;
+  --cyan: #ffc857;
+  --green: #4ade80;
+  --radius: 24px;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -29,7 +29,7 @@
 html { scroll-behavior: smooth; }
 
 body {
-  font-family: 'Inter', sans-serif;
+  font-family: 'DM Sans', sans-serif;
   background: var(--bg);
   color: var(--text);
   overflow-x: hidden;
@@ -43,7 +43,7 @@ a { color: inherit; text-decoration: none; }
 /* SCROLLBAR */
 ::-webkit-scrollbar { width: 8px; }
 ::-webkit-scrollbar-track { background: var(--bg); }
-::-webkit-scrollbar-thumb { background: #343d54; border-radius: 20px; }
+::-webkit-scrollbar-thumb { background: #3a5246; border-radius: 20px; }
 
 /* BACKGROUND */
 .background-glow {
@@ -56,15 +56,15 @@ a { color: inherit; text-decoration: none; }
   pointer-events: none;
   z-index: -1;
 }
-.glow1 { background: #7045ff; top: -200px; left: -200px; }
-.glow2 { background: #00bfff; right: -250px; top: 600px; }
+.glow1 { background: #ff7a45; top: -200px; left: -200px; }
+.glow2 { background: #ffc857; right: -250px; top: 600px; }
 
 /* HEADER */
 header {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(8,11,20,.88);
+  background: rgba(11,20,17,.88);
   backdrop-filter: blur(20px);
   border-bottom: 1px solid rgba(255,255,255,.07);
 }
@@ -83,7 +83,7 @@ header {
   display: flex;
   align-items: center;
   gap: 12px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Syne', sans-serif;
   font-size: 19px;
   font-weight: 700;
 }
@@ -94,7 +94,7 @@ header {
   border-radius: 12px;
   display: grid;
   place-items: center;
-  background: linear-gradient(135deg,var(--accent),#20bfff);
+  background: linear-gradient(135deg,var(--accent),#ffc857);
   font-weight: 900;
   color: white;
 }
@@ -141,10 +141,10 @@ header {
   align-items: center;
   gap: 9px;
   padding: 9px 14px;
-  border: 1px solid rgba(124,92,255,.35);
-  background: rgba(124,92,255,.09);
+  border: 1px solid rgba(255,122,69,.35);
+  background: rgba(255,122,69,.09);
   border-radius: 30px;
-  color: #b5a5ff;
+  color: #ffb394;
   font-size: 12px;
   font-weight: 700;
   margin-bottom: 25px;
@@ -159,15 +159,15 @@ header {
 }
 
 .hero h1 {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Syne', sans-serif;
   font-size: clamp(43px,7vw,82px);
   line-height: 1.06;
-  letter-spacing: -4px;
+  letter-spacing: -3px;
   font-weight: 700;
 }
 
 .gradient-text {
-  background: linear-gradient(100deg,#9b7cff,#35c9ff);
+  background: linear-gradient(100deg,#ff8a5b,#ffc857);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -189,7 +189,7 @@ header {
   justify-content: center;
   gap: 10px;
   padding: 14px 22px;
-  border-radius: 11px;
+  border-radius: 40px;
   border: 1px solid var(--border);
   font-size: 13px;
   font-weight: 700;
@@ -197,12 +197,12 @@ header {
 }
 
 .btn-primary {
-  background: linear-gradient(120deg,#7855ff,#4a8cff);
+  background: linear-gradient(120deg,#ff7a45,#f4a62a);
   color: white;
   border: none;
-  box-shadow: 0 8px 30px rgba(111,80,255,.2);
+  box-shadow: 0 8px 30px rgba(255,122,69,.2);
 }
-.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 35px rgba(111,80,255,.35); }
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 35px rgba(255,122,69,.35); }
 
 .btn-secondary { background: var(--panel); }
 .btn-secondary:hover { border-color: var(--accent); }
@@ -221,7 +221,7 @@ header {
   position: absolute;
   width: 100%;
   height: 100%;
-  border: 1px solid rgba(124,92,255,.25);
+  border: 1px solid rgba(255,122,69,.25);
   border-radius: 50%;
   animation: rotate 18s linear infinite;
 }
@@ -243,7 +243,7 @@ header {
   width: 75%;
   height: 75%;
   animation-direction: reverse;
-  border-color: rgba(0,212,255,.2);
+  border-color: rgba(255,200,87,.2);
 }
 
 .hero-avatar {
@@ -252,9 +252,9 @@ header {
   border-radius: 45px;
   display: grid;
   place-items: center;
-  background: linear-gradient(145deg,#7754ff,#0e9fd7);
-  box-shadow: 0 0 80px rgba(124,92,255,.25);
-  font-family: 'Space Grotesk';
+  background: linear-gradient(145deg,#ff7a45,#e0a21f);
+  box-shadow: 0 0 80px rgba(255,122,69,.25);
+  font-family: 'Syne';
   font-size: 65px;
   font-weight: 800;
 }
@@ -280,7 +280,7 @@ header {
 }
 .stat-card:hover { transform: translateY(-5px); border-color: var(--accent); }
 
-.stat-number { font-size: 32px; font-weight: 800; font-family: 'Space Grotesk'; }
+.stat-number { font-size: 32px; font-weight: 800; font-family: 'Syne'; }
 .stat-label { color: var(--muted); font-size: 12px; margin-top: 7px; }
 
 /* SECTIONS */
@@ -304,7 +304,7 @@ header {
 }
 
 .section-title {
-  font-family: 'Space Grotesk';
+  font-family: 'Syne';
   font-size: clamp(29px,4vw,42px);
   letter-spacing: -1.5px;
 }
@@ -358,7 +358,7 @@ header {
   transition: .3s;
 }
 .filter-btn:hover,
-.filter-btn.active { color: white; background: rgba(124,92,255,.18); border-color: var(--accent); }
+.filter-btn.active { color: white; background: rgba(255,122,69,.18); border-color: var(--accent); }
 
 /* PROJECT GRID */
 .project-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; }
@@ -374,7 +374,7 @@ header {
 }
 .project-card:hover {
   transform: translateY(-7px);
-  border-color: rgba(124,92,255,.7);
+  border-color: rgba(255,122,69,.7);
   box-shadow: 0 15px 40px rgba(0,0,0,.25);
 }
 
@@ -388,7 +388,7 @@ header {
   height: 195px;
   object-fit: cover;
   display: block;
-  background: #20283b;
+  background: #1c2e25;
   transition: .5s;
 }
 .project-card:hover .project-image { transform: scale(1.04); }
@@ -399,13 +399,13 @@ header {
   position: absolute;
   bottom: 13px;
   left: 13px;
-  background: rgba(8,11,20,.85);
+  background: rgba(11,20,17,.85);
   backdrop-filter: blur(10px);
   border: 1px solid rgba(255,255,255,.12);
   padding: 7px 11px;
   border-radius: 7px;
   font-size: 10px;
-  color: #d6ccff;
+  color: #ffd9c7;
 }
 
 .project-content { padding: 21px; }
@@ -419,7 +419,7 @@ header {
   margin-bottom: 12px;
 }
 
-.project-content h3 { font-size: 17px; font-family: 'Space Grotesk'; margin-bottom: 10px; }
+.project-content h3 { font-size: 17px; font-family: 'Syne'; margin-bottom: 10px; }
 .project-content p { color: var(--muted); font-size: 12px; line-height: 1.7; min-height: 42px; }
 
 .project-footer {
@@ -437,11 +437,11 @@ header {
   padding: 5px 8px;
   border-radius: 5px;
   background: var(--panel2);
-  color: #aab5cc;
+  color: #b6c9bd;
   font-size: 9px;
 }
 
-.view-project { color: #a997ff; font-size: 11px; font-weight: 700; }
+.view-project { color: #ff9d73; font-size: 11px; font-weight: 700; }
 
 /* EMPTY */
 .empty {
@@ -463,7 +463,7 @@ header {
   border: 1px solid var(--border);
   border-radius: var(--radius);
 }
-.about-card h3 { font-family: 'Space Grotesk'; font-size: 20px; margin-bottom: 17px; }
+.about-card h3 { font-family: 'Syne'; font-size: 20px; margin-bottom: 17px; }
 .about-card p { font-size: 13px; color: var(--muted); line-height: 1.9; }
 
 .skill-list { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -474,7 +474,7 @@ header {
   border-radius: 8px;
   padding: 11px 13px;
   font-size: 11px;
-  color: #c4b7ff;
+  color: #ffbf9e;
 }
 
 /* TIMELINE */
@@ -502,11 +502,11 @@ header {
   margin: 100px auto;
   padding: 60px 30px;
   text-align: center;
-  background: linear-gradient(135deg,rgba(124,92,255,.15),rgba(0,212,255,.07));
+  background: linear-gradient(135deg,rgba(255,122,69,.15),rgba(255,200,87,.07));
   border: 1px solid var(--border);
   border-radius: 22px;
 }
-.contact h2 { font-family: 'Space Grotesk'; font-size: 35px; margin-bottom: 15px; }
+.contact h2 { font-family: 'Syne'; font-size: 35px; margin-bottom: 15px; }
 .contact p { color: var(--muted); font-size: 13px; margin-bottom: 25px; }
 
 /* MODAL */
@@ -527,7 +527,7 @@ header {
 .modal-box {
   width: 100%;
   max-width: 850px;
-  background: #101522;
+  background: #111d18;
   border: 1px solid var(--border);
   border-radius: 20px;
   overflow: hidden;
@@ -541,7 +541,7 @@ header {
   to { opacity: 1; transform: translateY(0); }
 }
 
-.modal-cover { width: 100%; height: 360px; object-fit: cover; display: block; background: #20283b; }
+.modal-cover { width: 100%; height: 360px; object-fit: cover; display: block; background: #1c2e25; }
 
 .modal-close {
   position: absolute;
@@ -560,7 +560,7 @@ header {
 .modal-body { padding: 35px; }
 
 .modal-category {
-  color: #ad9bff;
+  color: #ff9d73;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 1px;
@@ -568,7 +568,7 @@ header {
   margin-bottom: 12px;
 }
 
-.modal-body h2 { font-family: 'Space Grotesk'; font-size: 32px; margin-bottom: 15px; }
+.modal-body h2 { font-family: 'Syne'; font-size: 32px; margin-bottom: 15px; }
 .modal-description { color: var(--muted); font-size: 13px; line-height: 1.9; }
 
 .detail-section { margin-top: 30px; }
@@ -583,7 +583,7 @@ header {
 
 .modal-tags span {
   background: var(--panel2);
-  color: #c6b9ff;
+  color: #ffc4a8;
   border: 1px solid var(--border);
   border-radius: 7px;
   padding: 9px 12px;
@@ -621,7 +621,7 @@ footer strong { color: white; }
   font-size: 20px;
   display: none;
   z-index: 80;
-  box-shadow: 0 5px 20px rgba(124,92,255,.3);
+  box-shadow: 0 5px 20px rgba(255,122,69,.3);
 }
 
 /* RESPONSIVE */
@@ -641,7 +641,7 @@ footer strong { color: white; }
     top: 65px;
     left: 0;
     right: 0;
-    background: #101522;
+    background: #111d18;
     border-bottom: 1px solid var(--border);
     padding: 22px;
     flex-direction: column;
@@ -683,8 +683,8 @@ footer strong { color: white; }
 <header>
   <nav class="navbar">
     <a href="#" class="logo">
-      <div class="logo-icon">CF</div>
-      CLAUDIO<span>.DEV</span>
+      <div class="logo-icon">BR</div>
+      BENJA<span>.DEV</span>
     </a>
 
     <button class="menu-button" id="menuButton" aria-label="Abrir menú">☰</button>
@@ -694,7 +694,7 @@ footer strong { color: white; }
       <a href="#proyectos">Proyectos</a>
       <a href="#sobre-mi">Sobre mí</a>
       <a href="#trayectoria">Trayectoria</a>
-      <a class="github-link" href="https://github.com/claudinosasa2" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="github-link" href="https://github.com/benjarodriguez0810" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </nav>
 </header>
@@ -712,8 +712,8 @@ footer strong { color: white; }
     </div>
 
     <h1>
-      MI AÑO EN<br>
-      <span class="gradient-text">PROYECTOS.</span>
+      IDEAS QUE<br>
+      <span class="gradient-text">SE CREAN.</span>
     </h1>
 
     <p class="hero-description">
@@ -725,7 +725,7 @@ footer strong { color: white; }
     <div class="hero-buttons">
       <a href="#proyectos" class="btn btn-primary">Explorar proyectos ↓</a>
 
-      <a href="https://github.com/claudinosasa2" target="_blank" rel="noopener" class="btn btn-secondary">
+      <a href="https://github.com/benjarodriguez0810" target="_blank" rel="noopener" class="btn btn-secondary">
         <span>⌘</span> Mi GitHub
       </a>
     </div>
@@ -735,7 +735,7 @@ footer strong { color: white; }
   <div class="hero-visual">
     <div class="orbit"></div>
     <div class="orbit orbit2"></div>
-    <div class="hero-avatar">CF</div>
+    <div class="hero-avatar">BR</div>
   </div>
 
 </section>
@@ -823,8 +823,8 @@ footer strong { color: white; }
     <div class="about-card">
       <h3>¿Quién soy?</h3>
       <p>
-        Soy Claudio Farias, estudiante interesado en la tecnología,
-        programación, desarrollo web, electrónica y creación de videojuegos.
+        Soy Benja Rodríguez, creador interesado en la tecnología,
+        programación, desarrollo web y creación de videojuegos.
         Este portfolio reúne mis trabajos y muestra mi evolución,
         mis aprendizajes y las cosas que fui desarrollando.
       </p>
@@ -841,15 +841,11 @@ footer strong { color: white; }
         <span class="skill">HTML</span>
         <span class="skill">CSS</span>
         <span class="skill">JavaScript</span>
-        <span class="skill">PHP</span>
-        <span class="skill">MySQL</span>
-        <span class="skill">XAMPP</span>
-        <span class="skill">Arduino</span>
-        <span class="skill">ESP32</span>
-        <span class="skill">Godot</span>
-        <span class="skill">GitHub</span>
         <span class="skill">Python</span>
-        <span class="skill">p5.js</span>
+        <span class="skill">Lua</span>
+        <span class="skill">Roblox Studio</span>
+        <span class="skill">Git</span>
+        <span class="skill">GitHub</span>
       </div>
     </div>
 
@@ -882,8 +878,8 @@ footer strong { color: white; }
       <div class="timeline-item">
         <h4>Desarrollo y experimentación</h4>
         <p>
-          Trabajo con bases de datos, sensores, microcontroladores,
-          programación y desarrollo de videojuegos.
+          Trabajo con programación, lógica y desarrollo de videojuegos
+          en Roblox Studio.
         </p>
       </div>
 
@@ -917,7 +913,7 @@ footer strong { color: white; }
 
   <p>Podés encontrar mis repositorios y trabajos directamente en GitHub.</p>
 
-  <a href="https://github.com/claudinosasa2" target="_blank" rel="noopener" class="btn btn-primary">
+  <a href="https://github.com/benjarodriguez0810" target="_blank" rel="noopener" class="btn btn-primary">
     Visitar mi GitHub ↗
   </a>
 
@@ -926,7 +922,7 @@ footer strong { color: white; }
 </main>
 
 <footer>
-  <p>Diseñado y desarrollado por <strong>Claudio Farias</strong></p>
+  <p>Diseñado y desarrollado por <strong>Benja Rodríguez</strong></p>
   <p>© 2026 · Portfolio personal · Todos los proyectos reunidos en un lugar.</p>
 </footer>
 
@@ -1002,212 +998,47 @@ const projects = [
 
 {
   id: 1,
-  title: "Dashboard de sensores ESP32",
-  category: "Electrónica",
-  date: "2026-09-01",
-  image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200",
-  description: "Sistema para visualizar información obtenida mediante sensores electrónicos.",
-  objective: "Mostrar las mediciones de sensores en una interfaz web organizada.",
-  about: "Proyecto de electrónica e informática que utiliza un ESP32 para obtener datos de sensores y mostrarlos en una página tipo dashboard.",
-  development: "Se trabaja con la conexión de sensores, lectura de valores y comunicación entre el microcontrolador y una interfaz web.",
-  technologies: ["ESP32","DHT22","HTML","CSS","JavaScript"],
+  title: "ETERNAL WORLD",
+  category: "Videojuegos",
+  date: "2026-12-07",
+  image: "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=1200",
+  description: "MMORPG de fantasía creado en Roblox Studio, desarrollado por fases.",
+  objective: "Crear un mundo abierto con combate, niveles y progresión.",
+  about: "Juego ambientado en Greenfall: personaje, ciudad inicial, NPC, enemigos, espada, experiencia, HUD y guardado de datos.",
+  development: "Desarrollo por fases a partir de un documento maestro de diseño. La Alpha 0.1 incluye un sector de Greenfall jugable.",
+  technologies: ["Roblox Studio", "Lua"],
   gallery: [],
-  link: "https://github.com/claudinosasa2/ESP32"
+  link: "https://github.com/benjarodriguez0810"
 },
 
 {
   id: 2,
-  title: "Base de datos Huerta",
-  category: "Programación",
-  date: "2026-08-28",
-  image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1200",
-  description: "Diseño de una base de datos para registrar información de una huerta.",
-  objective: "Organizar las mediciones y los registros de sensores.",
-  about: "Proyecto de base de datos llamado Huerta, relacionado con el almacenamiento de información de humedad, suelo y temperatura.",
-  development: "Creación de la base de datos y definición de estructuras para almacenar distintos tipos de mediciones.",
-  technologies: ["MySQL","XAMPP","PHP"],
+  title: "Proyecto de ejemplo 2",
+  category: "Desarrollo web",
+  date: "2026-11-15",
+  image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200",
+  description: "Descripción corta de lo que hace este proyecto.",
+  objective: "Qué problema resuelve o qué querías lograr.",
+  about: "Explicá de qué trata el proyecto con tus palabras.",
+  development: "Contá cómo lo fuiste haciendo y qué aprendiste.",
+  technologies: ["HTML", "CSS", "JavaScript"],
   gallery: [],
-  link: "https://github.com/claudinosasa2/huerta-"
+  link: "https://github.com/benjarodriguez0810"
 },
 
 {
   id: 3,
-  title: "Aplicación con PHP y MySQL",
+  title: "Proyecto de ejemplo 3",
   category: "Programación",
-  date: "2026-08-20",
+  date: "2026-10-10",
   image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1200",
-  description: "Desarrollo de una aplicación utilizando programación del lado del servidor.",
-  objective: "Practicar la conexión entre PHP y una base de datos.",
-  about: "Trabajo relacionado con la creación de sistemas web y almacenamiento de información.",
-  development: "Uso de PHP para procesar información y MySQL para almacenar registros.",
-  technologies: ["PHP","MySQL","XAMPP","HTML"],
+  description: "Descripción corta de lo que hace este proyecto.",
+  objective: "Qué problema resuelve o qué querías lograr.",
+  about: "Explicá de qué trata el proyecto con tus palabras.",
+  development: "Contá cómo lo fuiste haciendo y qué aprendiste.",
+  technologies: ["Python", "GitHub"],
   gallery: [],
-  link: "https://github.com/claudinosasa2/HTML"
-},
-
-{
-  id: 4,
-  title: "Animación interactiva",
-  category: "Programación",
-  date: "2026-08-15",
-  image: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1200",
-  description: "Experimentación con animaciones y programación visual.",
-  objective: "Crear una animación mediante código.",
-  about: "Proyecto de programación creativa realizado con herramientas de desarrollo visual.",
-  development: "Uso de funciones, movimientos, coordenadas y elementos gráficos.",
-  technologies: ["p5.js","JavaScript"],
-  gallery: [],
-  link: "https://github.com/claudinosasa2/py"
-},
-
-{
-  id: 5,
-  title: "Diseños gráficos",
-  category: "Diseño",
-  date: "2026-08-10",
-  image: "https://images.unsplash.com/photo-1558655146-d09347e92766?w=1200",
-  description: "Colección de trabajos relacionados con diseño gráfico y comunicación visual.",
-  objective: "Desarrollar piezas visuales para diferentes propuestas.",
-  about: "Trabajos de diseño de imágenes, composiciones, carteles y recursos gráficos.",
-  development: "Creación de diseños a partir de ideas y referencias visuales.",
-  technologies: ["Diseño gráfico","Edición"],
-  gallery: [],
-  link: "https://github.com/claudinosasa2/graficas"
-},
-
-{
-  id: 6,
-  title: "Encuesta digital",
-  category: "Programación",
-  date: "2026-08-05",
-  image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200",
-  description: "Proyecto relacionado con la recopilación y organización de respuestas.",
-  objective: "Practicar la creación de formularios y gestión de datos.",
-  about: "Aplicación orientada a recibir respuestas mediante una encuesta.",
-  development: "Organización de campos, formularios y almacenamiento de información.",
-  technologies: ["HTML","PHP","MySQL"],
-  gallery: [],
-  link: "https://github.com/claudinosasa2/encuesta"
-},
-
-{
-  id: 7,
-  title: "Trabajos de HTML",
-  category: "Desarrollo web",
-  date: "2026-07-20",
-  image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200",
-  description: "Prácticas y ejercicios de creación de páginas web.",
-  objective: "Aprender a estructurar páginas utilizando HTML.",
-  about: "Colección de ejercicios relacionados con etiquetas, estructuras y contenido web.",
-  development: "Creación de documentos HTML y organización de elementos de una página.",
-  technologies: ["HTML","CSS"],
-  gallery: [],
-  link: "https://github.com/claudinosasa2/HTML"
-},
-
-{
-  id: 8,
-  title: "Recursos de programación",
-  category: "Programación",
-  date: "2026-07-10",
-  image: "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=1200",
-  description: "Repositorio de materiales y recursos relacionados con programación.",
-  objective: "Organizar recursos para estudiar y desarrollar proyectos.",
-  about: "Colección de materiales y archivos utilizados durante el aprendizaje.",
-  development: "Organización de recursos digitales y archivos de referencia.",
-  technologies: ["Programación","GitHub"],
-  gallery: [],
-  link: "https://github.com/claudinosasa2/RECURSIVIDAD"
-},
-
-{
-  id: 9,
-  title: "Proyecto de examen",
-  category: "Educación",
-  date: "2026-06-15",
-  image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1200",
-  description: "Materiales y ejercicios relacionados con actividades educativas.",
-  objective: "Organizar trabajos y actividades escolares.",
-  about: "Repositorio destinado a reunir materiales de estudio y ejercicios.",
-  development: "Organización de archivos y contenidos para diferentes actividades.",
-  technologies: ["Documentación","GitHub"],
-  gallery: [],
-  link: "https://github.com/claudinosasa2/Examen"
-},
-
-{
-  id: 10,
-  title: "Prácticas y ejercicios",
-  category: "Educación",
-  date: "2026-05-20",
-  image: "https://images.unsplash.com/photo-1456324504439-367cee3b3c32?w=1200",
-  description: "Colección de ejercicios y actividades de aprendizaje.",
-  objective: "Registrar las prácticas realizadas durante el año.",
-  about: "Trabajos y actividades relacionados con el aprendizaje de diferentes contenidos.",
-  development: "Resolución y organización de ejercicios.",
-  technologies: ["Estudio","Documentación"],
-  gallery: [],
-  link: "https://github.com/claudinosasa2/pront"
-},
-
-{
-  id: 11,
-  title: "Markdown",
-  category: "Programación",
-  date: "2026-05-10",
-  image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200",
-  description: "Prácticas de escritura y organización de documentación con Markdown.",
-  objective: "Aprender a estructurar documentos técnicos.",
-  about: "Repositorio relacionado con la utilización del lenguaje de marcado Markdown.",
-  development: "Uso de títulos, listas, enlaces y elementos de documentación.",
-  technologies: ["Markdown","GitHub"],
-  gallery: [],
-  link: "https://github.com/claudinosasa2/markdown"
-},
-
-{
-  id: 12,
-  title: "Bootstrap",
-  category: "Desarrollo web",
-  date: "2026-04-20",
-  image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200",
-  description: "Prácticas de diseño y desarrollo web utilizando Bootstrap.",
-  objective: "Crear interfaces adaptables a diferentes dispositivos.",
-  about: "Trabajos relacionados con componentes y herramientas de Bootstrap.",
-  development: "Uso de grillas, botones, componentes y estilos adaptables.",
-  technologies: ["HTML","CSS","Bootstrap"],
-  gallery: [],
-  link: "https://github.com/claudinosasa2/boostrap"
-},
-
-{
-  id: 13,
-  title: "Proyecto de huerta",
-  category: "Electrónica",
-  date: "2026-04-10",
-  image: "https://images.unsplash.com/photo-1492496913980-501348b61469?w=1200",
-  description: "Trabajo relacionado con el seguimiento de variables de una huerta.",
-  objective: "Organizar información relacionada con el estado del suelo y el ambiente.",
-  about: "Proyecto que relaciona tecnología, mediciones y seguimiento de variables.",
-  development: "Organización de información y trabajo con registros de mediciones.",
-  technologies: ["Sensores","MySQL","Electrónica"],
-  gallery: [],
-  link: "https://github.com/claudinosasa2/huerta-"
-},
-
-{
-  id: 14,
-  title: "Claudio Tareas",
-  category: "Educación",
-  date: "2026-03-15",
-  image: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=1200",
-  description: "Repositorio destinado a organizar tareas y actividades.",
-  objective: "Reunir archivos y actividades en un mismo lugar.",
-  about: "Espacio digital para organizar diferentes trabajos y materiales.",
-  development: "Organización de archivos y documentación.",
-  technologies: ["GitHub","Documentación"],
-  gallery: [],
-  link: "https://github.com/claudinosasa2/claudio-tareas"
+  link: "https://github.com/benjarodriguez0810"
 }
 
 ];
@@ -1332,7 +1163,7 @@ function renderProjects() {
           src="${safeURL(project.image)}"
           alt="${escapeHTML(project.title)}"
           loading="lazy"
-          onerror="this.src='https://placehold.co/900x500/151c2b/ffffff?text=Proyecto'">
+          onerror="this.src='https://placehold.co/900x500/17261f/ffffff?text=Proyecto'">
 
         <span class="project-category">
           ${escapeHTML(project.category)}
@@ -1404,7 +1235,7 @@ function safeURL(value) {
 
   } catch(error) {}
 
-  return "https://placehold.co/900x500/151c2b/ffffff?text=Proyecto";
+  return "https://placehold.co/900x500/17261f/ffffff?text=Proyecto";
 
 }
 
@@ -1425,7 +1256,7 @@ function openProject(id) {
 
   modalImage.onerror = () => {
     modalImage.onerror = null;
-    modalImage.src = "https://placehold.co/900x500/151c2b/ffffff?text=Proyecto";
+    modalImage.src = "https://placehold.co/900x500/17261f/ffffff?text=Proyecto";
   };
   modalImage.src = safeURL(project.image);
   modalImage.alt = project.title;
@@ -1565,7 +1396,7 @@ topButton.addEventListener("click",() => {
 createFilters();
 renderProjects();
 
-console.log("Portfolio de Claudio Farias iniciado correctamente.");
+console.log("Portfolio de Benja Rodríguez iniciado correctamente.");
 console.log("Proyectos registrados:",projects.length);
 
 </script>
